@@ -1,0 +1,64 @@
+/******************************************************************************/
+/*(((((((( defining accent color )))))*/
+
+@define-color color_accent #7E9CD8;
+@define-color disabled_color_accent mix(shade(@color_accent, 0.60), shade(@normal_button_color, 0.85), 0.3);
+
+/******************************************************************************/
+/*(((((((( defining headerbar colors )))))*/
+
+@define-color headerbar_color #2A2A37;
+@define-color headerbar_text_color #DCD7BA;
+@define-color headerbar_selected_text_color #FFFFFF;
+@define-color headerbar_text_shadow_color /*transparent;*/ #000000;
+@define-color headerbar_selected_text_shadow_color #000000;
+@define-color headerbar_selected_accent_color @color_accent;
+
+/******************************************************************************/
+/*(((((((( defining color for bottom edge )))))*/
+
+@define-color bottom_edge_color @headerbar_color;
+
+/******************************************************************************/
+/*(((((((( defining normal button color )))))*/
+
+@define-color normal_button_color #363646;
+
+/******************************************************************************/
+/*(((((((( defining colors for other widgets )))))*/
+
+@define-color text_color #DCD7BA;
+@define-color selected_text_color #FFFFFF;
+@define-color text_shadow_color #000000;
+@define-color disabled_text_color #727169;
+
+/******************************************************************************/
+/*(((((((((( defining colors of the sidebar )))))))))*/
+
+@define-color sidebar_bg_color #363646;
+@define-color sidebar_bg_color_hover #C8C093;
+@define-color sidebar_color_accent @color_accent;
+@define-color sidebar_text_color #DCD7BA;
+@define-color sidebar_text_color_hover #FFFFFF;
+@define-color sidebar_selected_text_color #FFFFFF;
+
+/******************************************************************************/
+/*(((((((((( defining bg-color of menus/popover )))))))))*/
+
+@define-color menu_popover_bg_color #1F1F28;
+@define-color menu_popover_color_accent @sidebar_color_accent;
+
+/******************************************************************************/
+/*(((((((((( defining windows background color )))))))))*/
+
+@define-color global_bg_color #1F1F28;
+@define-color nautilus_notebook_bg_color #1F1F28;
+
+/******************************************************************************/
+/*(((((((( defining the colors of the windowbuttons )))))*/
+
+@define-color minimize_color #DCA561;
+@define-color maximize_color @color_accent;
+@define-color close_color #C34043;
+@define-color restore_color @maximize_color;
+@define-color backdrop_color #957FB8;
